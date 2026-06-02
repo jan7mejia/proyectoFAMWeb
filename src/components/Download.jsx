@@ -21,7 +21,7 @@ function Download() {
         {/* Botón de descarga */}
         <div className="mb-5">
           <a
-            href="https://expo.dev/accounts/jan777/projects/TransporteCbbaApp/builds/b49e8d10-c70f-436b-b2e6-202aad95f6bd"
+            href="https://expo.dev/accounts/jan777/projects/TransporteCbbaApp/builds/4dd243a8-1e35-49dc-9b9f-5b3e8a8dec8f"
             target="_blank"
             rel="noopener noreferrer"
             className="btn btn-primary btn-lg"
