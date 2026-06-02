@@ -1,0 +1,92 @@
+:root {
+  --primary: #1e3a5f;
+  --secondary: #44546a;
+  --accent: #4f8cff;
+  --light: #eef2f7;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #eef2f7;
+}
+
+section {
+  padding: 90px 0;
+}
+
+.section-title {
+  color: var(--primary);
+  font-weight: bold;
+  margin-bottom: 50px;
+}
+
+.alt-section {
+  background: #f7f9fc;
+}
+
+.dark-section {
+  background: linear-gradient(
+    135deg,
+    #1e3a5f,
+    #44546a
+  );
+  color: white;
+}
+
+.custom-card {
+  border: none;
+  border-radius: 20px;
+  transition: .3s;
+}
+
+.custom-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0,0,0,.15);
+}
+
+.feature-icon {
+  font-size: 60px;
+  color: var(--primary);
+}
+
+.btn-paybus {
+  background: #4f8cff;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+.btn-paybus:hover {
+  background: #3574ea;
+  color: white;
+}
+
+.logo-paybus {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+}
+
+.stat-box h1 {
+  font-size: 50px;
+  font-weight: bold;
+}
+
+footer {
+  background: #162c47;
+}
